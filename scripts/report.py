@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only Codex desktop/CLI token-cost estimates, independent of Claude/Joyia."""
+"""Read-only Codex desktop/CLI token-cost estimates, independent of Claude/gateway."""
 import argparse
 from datetime import datetime, timezone
 import json
